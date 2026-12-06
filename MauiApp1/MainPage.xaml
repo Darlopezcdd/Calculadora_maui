@@ -1,0 +1,59 @@
+﻿<ContentPage x:Class="MauiApp1.MainPage"
+             Title="Calculadora">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="24"
+            Spacing="16"
+            VerticalOptions="Center">
+
+            <Label
+                Text="Calculadora Básica"
+                Style="{StaticResource Headline}"
+                HorizontalOptions="Center" />
+
+            <Entry
+                x:Name="Num1Entry"
+                Placeholder="Número 1"
+                Keyboard="Numeric" />
+
+            <Entry
+                x:Name="Num2Entry"
+                Placeholder="Número 2"
+                Keyboard="Numeric" />
+
+            <Grid ColumnDefinitions="*,*,*,*"
+                  ColumnSpacing="10">
+                <Button
+                    Text="+"
+                    FontSize="22"
+                    Clicked="OnOperacionClicked" />
+                <Button
+                    Grid.Column="1"
+                    Text="-"
+                    FontSize="22"
+                    Clicked="OnOperacionClicked" />
+                <Button
+                    Grid.Column="2"
+                    Text="×"
+                    FontSize="22"
+                    Clicked="OnOperacionClicked" />
+                <Button
+                    Grid.Column="3"
+                    Text="÷"
+                    FontSize="22"
+                    Clicked="OnOperacionClicked" />
+            </Grid>
+
+            <Label
+                x:Name="ResultadoLabel"
+                Text="Resultado: 0"
+                FontSize="24"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                Margin="0,12,0,0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
